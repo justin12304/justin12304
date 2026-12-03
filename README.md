@@ -1,4 +1,4 @@
-<h1>Hi, I'm Justin, an <a href="https://linkedin.com/in/Josh">IT Professional</a>☺</h1>
+<h1>Hi, I'm Justin, an <a IT Help Desk Beginner</a>☺</h1>
 
 <h2>👨‍💻 Information Technology Projects:</h2>
 
